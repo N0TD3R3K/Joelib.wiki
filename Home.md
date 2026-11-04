@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-Joe is a mysterious figure existing in a different universe - the Joe universe. We, as human beings, currently have only limited understanding to the Joe universe. We will be very happy if you are willing to join the team of Joe studies. This wiki will explain our current understandings, study progress and documents about Joe.
+Joe is a mysterious figure existing in a different universe - the Joe Universe. We, as human beings, currently have only limited understanding to the Joe universe. We will be very happy if you are willing to join the team of Joe studies. This wiki will explain our current understandings, study progress and documents about Joe.
 
 ***
 
