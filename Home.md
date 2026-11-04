@@ -6,7 +6,7 @@ Joe is a mysterious figure existing in a different universe - the Joe universe. 
 
 ***
 
-
+![alt](https://github.com/N0TD3R3K/Joelib/blob/c769c01d6986a68cc302fdbedfc535977fdc1294/first_discovery_of_joe.png)
 
 _Figure 1: First photo of the Joe Universe taken by humans, as a projection of an organism living in the Joe Universe_
 
